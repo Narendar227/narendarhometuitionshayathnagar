@@ -54,8 +54,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: '/images/narendar-logo.png',
-        width: 1200,
-        height: 1200,
+        width: 1254,
+        height: 1254,
         alt: 'Narendar Home Tuitions logo',
       },
     ],
@@ -71,12 +71,16 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  icons: {
+    icon: [{ url: '/icon-light-32x32.png', sizes: '32x32', type: 'image/png' }],
+    apple: [{ url: '/apple-icon.png', sizes: '180x180', type: 'image/png' }],
+  },
   generator: 'v0.app',
 }
 
 export const viewport: Viewport = {
   colorScheme: 'light',
-  themeColor: '#053067',
+  themeColor: '#17398F',
   width: 'device-width',
   initialScale: 1,
 }
@@ -88,7 +92,7 @@ const jsonLd = {
   name: 'Narendar Home Tuitions',
   image: `${siteUrl}/images/narendar-logo.png`,
   url: siteUrl,
-  telephone: '+91-6302267422',
+  telephone: '+91-6304079622',
   slogan: 'Learn Today, Lead Tomorrow',
   description:
     'Home tuition enquiries for families in Hayathnagar, Hyderabad, including nearby East Hyderabad neighborhoods.',

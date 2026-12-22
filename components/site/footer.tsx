@@ -1,7 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { MapPin, MessageCircle, Phone } from 'lucide-react'
-import { LOCATION, PHONE_DISPLAY, PHONE_TEL, WHATSAPP_URL } from './site-data'
+import { MapPin, MessageCircle } from 'lucide-react'
+import { LOCATION, PHONE_DISPLAY, WHATSAPP_URL } from './site-data'
 
 const QUICK_LINKS = [
   { label: 'Home', href: '/' },
@@ -33,7 +33,7 @@ const AREAS = [
 export function Footer() {
   return (
     <footer className="bg-brand text-brand-foreground">
-      <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 pb-28 pt-16 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div className="flex flex-col gap-4">
             <span className="inline-flex w-fit rounded-2xl bg-brand-foreground p-2">
@@ -42,7 +42,7 @@ export function Footer() {
                 alt="Narendar Home Tuitions"
                 width={150}
                 height={150}
-                className="h-14 w-auto"
+                className="h-20 w-auto sm:h-24"
               />
             </span>
             <p className="max-w-xs text-sm leading-relaxed text-brand-foreground/75">
@@ -98,10 +98,6 @@ export function Footer() {
               ))}
             </ul>
             <div className="flex flex-col gap-2">
-              <a href={PHONE_TEL} className="flex items-center gap-2 text-sm font-medium hover:text-gold">
-                <Phone className="size-4 text-gold" />
-                {PHONE_DISPLAY}
-              </a>
               <a
                 href={WHATSAPP_URL}
                 target="_blank"
@@ -109,7 +105,7 @@ export function Footer() {
                 className="flex items-center gap-2 text-sm font-medium hover:text-gold"
               >
                 <MessageCircle className="size-4 text-gold" />
-                WhatsApp us
+                WhatsApp: {PHONE_DISPLAY}
               </a>
               <p className="flex items-center gap-2 text-sm text-brand-foreground/75">
                 <MapPin className="size-4 text-gold" />
